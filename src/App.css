@@ -1,0 +1,42 @@
+.calculator {
+  text-align: center;
+  margin-top: 50px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+input {
+  width: 200px;
+  height: 30px;
+  font-size: 20px;
+  margin-bottom: 10px;
+  text-align: right;
+  padding: 5px;
+}
+
+.result {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #333;
+  font-weight: bold;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 60px);
+  gap: 10px;
+  justify-content: center;
+}
+
+button {
+  padding: 15px;
+  font-size: 18px;
+  cursor: pointer;
+  border: 1px solid #333;
+  border-radius: 8px;
+  background-color: #f3f3f3;
+  transition: 0.2s;
+}
+
+button:hover {
+  background-color: #ddd;
+}
